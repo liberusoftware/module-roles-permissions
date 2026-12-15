@@ -18,7 +18,7 @@
       "name": "roles-permissions"
     }
   },
-  "version": "1.10.1",
+  "version": "1.10.2",
   "autoload-dev": {
     "psr-4": {
       "Liberu\\Foundation\\RolesPermissions\\Tests\\": "tests/"
